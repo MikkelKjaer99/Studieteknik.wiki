@@ -4,7 +4,7 @@ Studieteknik wiki!
 ### Mark Down : [Tutorial](https://www.markdowntutorial.com/)
 
  * [italic and bold](https://user-images.githubusercontent.com/115460774/199476246-afcc049a-e914-4615-935a-2750c7408904.png)
- * [Headers](image" src="https://user-images.githubusercontent.com/115460774/199477903-c49e4477-8a7c-4a1c-b1e5-6e504d916324.png)
+ * [Headers](https://user-images.githubusercontent.com/115460774/199477903-c49e4477-8a7c-4a1c-b1e5-6e504d916324.png)
  * [Links](https://user-images.githubusercontent.com/115460774/199482639-e3678ffc-41f9-402d-af99-47b9ede9b391.png)
  * [Images](https://user-images.githubusercontent.com/115460774/199663822-5ee9f419-6b1c-45ed-8dac-93f922581f61.png)
  * [Blockquotes](https://user-images.githubusercontent.com/115460774/199664709-d883b6c0-539c-4eda-8e68-719ccd416ba4.png>)
